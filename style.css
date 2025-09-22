@@ -1,0 +1,389 @@
+.f1{
+    position: absolute;
+    padding: solid 1px white;
+    margin-left: 1200px;
+    margin-top: -40px;
+    
+}
+
+.a1{
+    width: 10px;
+    height: 10px;
+    border: 1px solid white;
+}
+    
+/* 
+.card{
+    position: relative;
+    width: 282px;
+    height: 590px;
+    border: 1px solid black;
+    display: flex;
+}
+.card img{
+    width: 282px;
+    height: 300px;
+    border-radius: 10px 10px 0 0 ;
+    position: relative;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+}
+
+.card p {
+    font-weight: 700;
+    font-size: 22px;
+    color: #656565;
+    margin-top: -10px;
+}
+
+.card h3{
+    font-weight: 700;
+    font-size: 34px;
+    margin-top: -10px;
+}
+
+.card h4{
+    font-weight: 400;
+    font-size: 29px;
+    color: #656565;
+    margin-top: -10px;
+}
+
+.card h1{
+ 
+    width: 282px;
+    height: 37px;
+    font-weight: 500;
+    font-size: 24px;
+    color: white;
+    background-color: black;
+    margin-top: -5px;
+}
+
+/* .section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 50px;
+}  */ 
+
+/* .card {
+    width: 282px;
+    height: 540px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    text-align: center;
+    display: flex;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+} */
+
+/* .card:hover {
+    transform: scale(1.1);
+} */
+/* 
+.card-text {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+   background-color: black;    
+  font-size: 20px;
+    padding: 20px 0;
+   
+
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+  text-align: center;
+  
+}
+
+
+.card-btns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+
+
+.card-btns {
+    gap: 50px;
+    box-shadow: none;
+}
+
+.update{
+    text-align: center;
+    width: 282px;
+    height: 41px;
+  background-color: rgb(8, 11, 8);
+    color:#fff ;
+    
+}
+.update:hover{
+    width: 210px;
+    height: 50px;
+background-color: rgb(13, 19, 13);
+    color:#fff ;
+    border-radius: 10px;
+}
+
+.delete {
+    border-radius: 8px;
+    border: 1px solid white;
+    color: white;
+    background-color: red;
+    width: 80px;
+    height: 30px;
+}
+
+.card-text {
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.block{
+    width: 400px;
+    height: 200px;
+    display: none;  
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #0000007d;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+.model{
+    
+padding: 15px 20px;
+    border-radius: 10px;
+
+    background-color: rgb(61, 61, 161);
+    display: flex;
+    flex-direction: column;
+
+}
+.model input{
+    margin: 10px 0;
+    width: 340px;
+    height: 20px;
+    padding: 10px 10px;
+}
+.model_btn{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 80px;
+}
+.model_btn button{
+    padding: 15px 15px;
+    border-radius: 15px;
+    font-size: 17px;
+    border: none;
+}
+.left{
+    background-color: rgb(6, 99, 6);
+    color: white;
+}
+.rigth{
+    background-color: rgb(110, 0, 0);
+    color: white;
+}
+.model input{
+    padding: 15px 15px;
+    border-radius: 15px;
+} */
+
+
+.f1{
+    position: absolute;
+    padding: solid 1px white;
+    margin-left: 1300px;
+    margin-top: -40px;
+    
+}
+
+.a1{
+   
+    width: 10px;
+    height: 10px;
+    border: 1px solid white;
+}
+h4{
+    margin-left: 1390px;
+    margin-top: -10px;
+    font-size: 20px;
+}
+.body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+}
+
+.var {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 20px;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 284px;
+    height: 514px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width:281px ;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+.card-text {
+    display: flex;
+   align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+
+}
+.cotainer{
+    width: 1312px;
+    margin: 0 auto;
+}
+.card-text h2 {
+   
+   font-weight: 900;
+}
+.menu {
+    display: flex;
+    justify-content: space-around;
+   background-color: black;    
+  font-size: 20px;
+    padding: 20px 0;
+   
+
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+  text-align: center;
+  
+}
+
+
+.card-btns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+
+
+.card-btns {
+    gap: 50px;
+    box-shadow: none;
+}
+
+.update{
+    width:100%;
+    height: 40px;
+  background-color: rgb(8, 11, 8);
+    color:#fff ;
+ 
+}
+
+  
+
+
+.delete {
+  
+    border: 1px solid white;
+    color: white;
+    background-color: red;
+    width: 80px;
+    height: 30px;
+}
+
+
+   
+
+
+
+.block{
+    width: 400px;
+    height: 200px;
+    display: none;  
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #0000007d;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+.model{
+    
+padding: 15px 20px;
+  
+
+    background-color: rgb(61, 61, 161);
+    display: flex;
+    flex-direction: column;
+
+}
+.model input{
+    margin: 10px 0;
+    width: 340px;
+    height: 20px;
+    padding: 10px 10px;
+}
+.model_btn{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 80px;
+}
+.model_btn button{
+    padding: 15px 15px;
+   
+    font-size: 17px;
+    border: none;
+}
+.left{
+    background-color: rgb(6, 99, 6);
+    color: white;
+}
+.rigth{
+    background-color: rgb(110, 0, 0);
+    color: white;
+}
+.model input{
+    padding: 15px 15px;
+  
+}
